@@ -2,19 +2,14 @@ let a:number=10;
 let b:number=2;
 export function add():void
 {
-    console.log(a+b)
+    console.log("Add 2 numbers " + (a+b))
 }
-add();
-
-
 export function divide(x:number,y:number)
 {
-     return x/y;
+     return " divide " + x/y;
 }
-console.log(divide(15,5))
-
-export function substract():void
+export  function substract():void
 {
-    console.log("Substraction default " + (a-b));
+    console.log("Substraction " + (a-b));
 }
 
